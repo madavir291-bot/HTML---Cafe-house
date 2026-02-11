@@ -1,0 +1,190 @@
+.container-fluid {
+  background-color: rgb(134, 78, 5) ;
+  width: 100%;
+  display: flex;
+  justify-items: space-between;
+  padding: 15px 18px;
+  align-items: center;
+  color: rgb(255, 245, 56);
+  /* font-family: "Brush Script MT", cursive; */
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  color: rgb(6, 13, 1);
+  font-family: "Brush Script MT", cursive;
+}
+
+.coffee {
+  display: flex;
+  gap: 10px;
+  font-size: 24px;
+  justify-items: center;
+  align-items: center;
+  /* background-color: black; */
+  color: rgb(233, 157, 58);
+
+
+}
+
+.cafe {
+  background-image: url(../images/cafe1.jpg);
+  height: 100vh;
+  /* width: 100vh; */
+  text-align: center;
+  color: aliceblue;
+  font-family: "Brush Script MT", cursive;
+}
+
+.cafe h2 {
+  color: rgb(233, 143, 65);
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.cafe h5 {
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.best {
+  color: rgb(239, 150, 62);
+  /* font-style: italic; */
+  font-family: "Brush Script MT", cursive;
+}
+ /* .best{ */
+  /* vertical-align: sub;*/
+  /* width: 50px;
+  height: 50px; 
+  border-radius: 10%;
+ }
+ */
+
+/* popular item */
+.container h2 {
+  font-family: "Brush Script MT", cursive;
+  color: rgb(214, 164, 57);
+}
+
+.cards {
+  background: white;
+  width: 250px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  padding-bottom: 50px;
+  position: relative;
+}
+
+.cards h5 {
+  font-family: "Brush Script MT", cursive;
+  color: #6aa8ef;
+  margin: 15px 0 10px;
+}
+
+.cards p {
+  color: #777;
+  padding: 0 15px;
+  font-size: 14px;
+}
+
+
+.circle {
+  position: absolute;
+  bottom: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #3b3b3b;
+  color: white;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 14px;
+  border: 3px solid white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+
+/* today's special */
+
+.special{
+  font-family: "Brush Script MT", cursive;
+  color: rgb(222, 196, 81);
+  }
+
+.card {
+  border: none;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card-img {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+
+.card-title, .card-text {
+  margin: 0;
+}
+
+.card-img-overlay {
+  border-radius: 10px;
+}
+
+/* daily menu */
+.daily{
+  font-family: "Brush Script MT", cursive;
+  color: rgb(222, 196, 81);
+}
+
+
+/* footer */
+.footer {
+  background: #030000;
+  padding: 40px 0;
+  font-family: Arial, sans-serif;
+  color:white ;
+}
+
+.footer-section h5 {
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.footer-section a {
+  color: #1566d2;
+  text-decoration: none;
+  margin-bottom: 8px;
+  display: inline-block;
+}
+
+.footer-section a:hover {
+  text-decoration: underline;
+}
+
+.footer-section .social-icons a {
+  color: #222;
+  font-size: 1.25rem;
+  margin: 10px 0;
+  display: inline-block;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+@media (max-width: 768px) {
+  .footer-section {
+    margin-bottom: 32px;
+  }
+}
